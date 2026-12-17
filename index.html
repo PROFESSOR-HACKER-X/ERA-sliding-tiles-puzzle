@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sliding Tiles Puzzle — ERA | CODE X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><span class="tag">ERA | CODE X · PUZZLE</span><h1>Sliding Tiles Puzzle</h1><p class="sub">Tap a tile next to the empty space to slide it. Put every number in order, left to right, top to bottom. Every shuffle is solvable.</p></header>
+<section class="card">
+<div class="grid g3"><div class="stat"><b id="moves">0</b><span>Moves</span></div>
+<div class="stat"><b id="timer">00:00</b><span>Time</span></div>
+<div class="stat"><b id="best">—</b><span>Best (moves)</span></div></div>
+<div class="seg" id="sizeSeg" style="margin-top:14px" role="group" aria-label="Board size">
+<button data-size="3" class="on">3 × 3 Easy</button><button data-size="4" class="ghost">4 × 4 Classic</button><button data-size="5" class="ghost">5 × 5 Expert</button></div>
+<p class="msg" id="msg">Tap a tile beside the empty space to slide it.</p>
+<div id="board" role="grid" aria-label="Sliding tiles board"></div>
+<div class="row" style="justify-content:center;margin-top:16px">
+<button id="shuffleBtn">&#8635; Shuffle</button>
+<button id="peekBtn" class="ghost">Peek at Goal</button></div>
+<p class="small" style="text-align:center">Arrow keys slide tiles too. Best score is saved per board size.</p></section>
+<footer class="brand"><div>DEVELOPER : PROFESSOR | PARI</div><div>TEAM : ERA | FAMILY</div><a class="wa" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">&#9733; Join WhatsApp Channel</a></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
